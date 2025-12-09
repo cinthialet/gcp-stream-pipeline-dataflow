@@ -1,0 +1,4 @@
+python-dotenv==1.0.1
+requests==2.31.0
+google-cloud-pubsub==2.21.0
+apache-beam[gcp]==2.57.0
